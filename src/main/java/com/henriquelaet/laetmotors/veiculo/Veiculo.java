@@ -51,6 +51,10 @@ public class Veiculo {
 
     private LocalDateTime atualizadoEm;
 
+    public Veiculo() {
+
+    }
+
     @PrePersist
     void aoCriar() {
         LocalDateTime agora = LocalDateTime.now();
@@ -65,5 +69,136 @@ public class Veiculo {
     @PreUpdate
     void aoAtualizar() {
         this.atualizadoEm = LocalDateTime.now();
+    }
+
+    //Getters
+    public Long getId() {
+        return id;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+
+    public String getVersao() {
+        return versao;
+    }
+
+    public Integer getAnoFabricacao() {
+        return anoFabricacao;
+    }
+
+    public Integer getAnoModelo() {
+        return anoModelo;
+    }
+
+    public String getCor() {
+        return cor;
+    }
+
+    public Integer getQuilometragem() {
+        return quilometragem;
+    }
+
+    public Combustivel getCombustivel() {
+        return combustivel;
+    }
+
+    public Cambio getCambio() {
+        return cambio;
+    }
+
+    public StatusVeiculo getStatus() {
+        return status;
+    }
+
+    public String getPlaca() {
+        return placa;
+    }
+
+    public String getChassi() {
+        return chassi;
+    }
+
+    public String getRenavam() {
+        return renavam;
+    }
+
+    public BigDecimal getPreco() {
+        return preco;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public LocalDateTime getCriadoEm() {
+        return criadoEm;
+    }
+
+    public LocalDateTime getAtualizadoEm() {
+        return atualizadoEm;
+    }
+
+    //Setters
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
+    }
+
+    public void setVersao(String versao) {
+        this.versao = versao;
+    }
+
+    public void setAnoFabricacao(Integer anoFabricacao) {
+        this.anoFabricacao = anoFabricacao;
+    }
+
+    public void setAnoModelo(Integer anoModelo) {
+        this.anoModelo = anoModelo;
+    }
+
+    public void setCor(String cor) {
+        this.cor = cor;
+    }
+
+    public void setQuilometragem(Integer quilometragem) {
+        this.quilometragem = quilometragem;
+    }
+
+    public void setCombustivel(Combustivel combustivel) {
+        this.combustivel = combustivel;
+    }
+
+    public void setCambio(Cambio cambio) {
+        this.cambio = cambio;
+    }
+
+    public void setPlaca(String placa) {
+        this.placa = placa;
+    }
+
+    public void setChassi(String chassi) {
+        this.chassi = chassi;
+    }
+
+    public void setRenavam(String renavam) {
+        this.renavam = renavam;
+    }
+
+    public void setPreco(BigDecimal preco) {
+        this.preco = preco;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
     }
 }
