@@ -1,9 +1,9 @@
 package com.henriquelaet.laetmotors.veiculo.dto;
 
-import com.henriquelaet.laetmotors.veiculo.Cambio;
-import com.henriquelaet.laetmotors.veiculo.Combustivel;
-import com.henriquelaet.laetmotors.veiculo.StatusVeiculo;
-import com.henriquelaet.laetmotors.veiculo.Veiculo;
+import com.henriquelaet.laetmotors.veiculo.domain.Cambio;
+import com.henriquelaet.laetmotors.veiculo.domain.Combustivel;
+import com.henriquelaet.laetmotors.veiculo.domain.StatusVeiculo;
+import com.henriquelaet.laetmotors.veiculo.domain.Veiculo;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

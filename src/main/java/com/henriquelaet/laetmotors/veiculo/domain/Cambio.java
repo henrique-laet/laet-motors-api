@@ -1,4 +1,4 @@
-package com.henriquelaet.laetmotors.veiculo;
+package com.henriquelaet.laetmotors.veiculo.domain;
 
 public enum Cambio {
     MANUAL,
